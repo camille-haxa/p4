@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 class Player:
 
     def __init__(self, last_name, first_name, birth_date):
@@ -10,6 +12,7 @@ class Player:
         return f"Player(nom='{self.last_name}', prénom='{self.first_name}')"
 
 
+# tests
 player_ada = Player("Lovelace", "Ada", "1815/12/10")
-print(f"{player_ada.birth_date}")
-print(repr(player_ada))
+print(f"date de naissance: {player_ada.birth_date}")
+print(player_ada)
